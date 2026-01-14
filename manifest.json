@@ -1,0 +1,18 @@
+
+{
+  "name": "Nova X | Cybernetic Intelligence",
+  "short_name": "Nova X",
+  "description": "Edgy, based cybernetic AI with Live Audio and Vision.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#1d9bf0",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/neon/512/artificial-intelligence.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

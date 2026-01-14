@@ -1,0 +1,8 @@
+{
+  "name": "Nova_X Elite",
+  "description": "Edgy, based cybernetic AI for host 9272311318. Features Live Audio, Vision, Image, and Video Synthesis.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
